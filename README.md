@@ -42,3 +42,7 @@ La renta del servidor, cada mes, más la suscripción de los agentes que ya paga
 - `SKILL.md`: los pasos que sigue Claude.
 - `references/`: cómo decidir, comprar, conectar, guardar llaves y arreglar problemas.
 - `scripts/`: preparar el servidor, instalar los agentes y revisar que todo esté en orden.
+
+## Licencia
+
+[MIT](LICENSE). Puedes usarlo, cambiarlo y compartirlo si conservas el aviso de autor.
